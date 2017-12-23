@@ -29,14 +29,17 @@ So how do we find the regions with the best rate of relics? Easy, we use the map
 http://www.somethinglovely.net/bdo/
 
 Clicking on sea regions, we see that BDO has many, many places to choose from.
+
 ![](https://i.gyazo.com/a269d521ba114a7e10f85e134b3d12ba.png)
 
 Clicking each region gives us a detailed look at the fish present:
+
 ![](https://i.gyazo.com/cf7dd32269f53c056588125522bb588f.png)
 
 Using Margoria south as an example, we see that there is only 1 type of green fish. This means that every time we hit the green loot table, there's a very high chance we'll get a relic or that fish, it's not distributed between a bunch of other green fish.
 
 Now let's look at Velia:
+
 ![](https://i.gyazo.com/1a0e9ac9c83f2fd28f5352f28a7fe872.png)
 
 We see that there's more types of green fish, decreasing our chances of getting relics. Furthermore, because there's so many people fishing here the resources are always exhausted. This adds 20-30 seconds to every bite time reducing your efficiency by over 200%!
