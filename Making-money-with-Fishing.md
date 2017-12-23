@@ -15,6 +15,8 @@ If you are lazy and want to fish in Velia, don't just squeeze yourself at the be
 
 ![](https://i.gyazo.com/a655d0dd1b62912e869744a96f877cfc.png)
 
+If you're under level 50 you don't even have to be in the safe zone, just fish out there and you can't be attacked because you're under level 50 😄 
+
 ## Deep Ocean Fishing AKA why Velia is bad
 The best places to fish right now however are deep ocean regions, and Grana river regions. Let me explain why.
 
