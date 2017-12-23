@@ -5,7 +5,7 @@ So you wanna make some silver or get memory fragments to repair all that gear ri
 
 To get started, refer to this video tutorial on how to start fishing: https://www.youtube.com/watch?v=waQ0FSMErRk
 
-Once you have acquired said fishing rod, you want to power-level your fishing ASAP to at least Skilled 5. This will allow you to use the coveted all purpose rod, the steel fishing rod.
+Once you have acquired said fishing rod, you want to power-level your fishing ASAP to at least Skilled 5 (just fish anywhere with Abundant resources). This will allow you to use the coveted all purpose rod, the steel fishing rod.
 
 http://bdocodex.com/us/item/16151/
 
