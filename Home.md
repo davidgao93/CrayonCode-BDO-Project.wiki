@@ -52,8 +52,8 @@ Any other problems report them in the discord please!
 * Rolls with trade goods
 
 **Credits:**
-CrayonCode for all the groundwork, bot is basically his
-S3anlike &  Rodent11 for the initial edits
-UJuliet for the French translation
-Google translate for the German translation
-Maximato for Processing UI enhancements and mouse movement randomnization
+* CrayonCode for all the groundwork, bot is basically his
+* S3anlike &  Rodent11 for the initial edits
+* UJuliet for the French translation
+* Google translate for the German translation
+* Maximato for Processing UI enhancements and mouse movement randomnization
